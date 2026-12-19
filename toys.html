@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop All Toys | ToyRush</title>
+<meta name="description" content="Explore ToyRush, an Australian toy shop concept for builders, racers and big imaginations.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/icon.png" type="image/png">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell nav-bar">
+<a class="wordmark" href="index.html" aria-label="ToyRush home"><span aria-hidden="true">✦</span> TOY<strong>RUSH</strong></a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="toys.html" aria-current="page">Shop</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<button type="button" class="bag-toggle" data-bag>Bag <span id="bag-count">0</span></button>
+</div></header>
+<main id="main"><section class="shell section"><div class="page-intro"><h1>Shop all toys.</h1><p>Find something to build, race or bring to game night.</p></div>
+<div class="filters" aria-label="Catalog filters">
+<label>Search toys<input id="search" type="search" placeholder="Try rocket or Mattel"></label>
+<label>Category<select id="category"><option value="">All categories</option><option>Building</option><option>Dolls</option><option>Action</option><option>RC &amp; vehicles</option><option>Games</option></select></label>
+<label>Sort by<select id="sort"><option value="">Featured</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option></select></label>
+</div><p id="results" role="status">8 toys</p><div class="grid" id="toy-grid"><article class="card" data-category="Building" data-name="LEGO Retro Space Rocket" data-price="49.99">
+<img src="assets/rocket.webp" alt="Rocket built from red and cream bricks" width="400" height="400" loading="lazy">
+<div class="card-body"><p class="meta">LEGO <span>·</span> Building</p><h3>Retro Space Rocket</h3><p>Build a retro-inspired rocket for an imaginary mission beyond the moon.</p>
+<div class="card-end"><strong>$49.99</strong><button type="button" class="add" data-add="rocket" aria-label="Add Retro Space Rocket to bag">Add <span aria-hidden="true">+</span></button></div></div></article><article class="card" data-category="Dolls" data-name="Mattel Fashion Studio Doll" data-price="29.99">
+<img src="assets/doll.webp" alt="Fashion doll in a pink outfit" width="400" height="400" loading="lazy">
+<div class="card-body"><p class="meta">Mattel <span>·</span> Dolls</p><h3>Fashion Studio Doll</h3><p>Style a runway look and make up stories for your next fashion show.</p>
+<div class="card-end"><strong>$29.99</strong><button type="button" class="add" data-add="doll" aria-label="Add Fashion Studio Doll to bag">Add <span aria-hidden="true">+</span></button></div></div></article><article class="card" data-category="Action" data-name="Hasbro Foam Dart Blaster" data-price="39.99">
+<img src="assets/blaster.webp" alt="Orange and teal foam dart toy blaster" width="400" height="400" loading="lazy">
+<div class="card-body"><p class="meta">Hasbro <span>·</span> Action</p><h3>Foam Dart Blaster</h3><p>Set up a target course for an active afternoon of play.</p>
+<div class="card-end"><strong>$39.99</strong><button type="button" class="add" data-add="blaster" aria-label="Add Foam Dart Blaster to bag">Add <span aria-hidden="true">+</span></button></div></div></article><article class="card" data-category="RC &amp; vehicles" data-name="Traxxas Off-Road Monster Truck" data-price="279.99">
+<img src="assets/monster.webp" alt="Red RC monster truck with chunky tyres" width="400" height="400" loading="lazy">
+<div class="card-body"><p class="meta">Traxxas <span>·</span> RC &amp; vehicles</p><h3>Off-Road Monster Truck</h3><p>Pick an open space and steer this off-road truck around your own course.</p>
+<div class="card-end"><strong>$279.99</strong><button type="button" class="add" data-add="monster" aria-label="Add Off-Road Monster Truck to bag">Add <span aria-hidden="true">+</span></button></div></div></article><article class="card" data-category="RC &amp; vehicles" data-name="Mattel Die-Cast Racing Trio" data-price="19.99">
+<img src="assets/diecast.webp" alt="Three miniature racing cars in blue, orange and red" width="400" height="400" loading="lazy">
+<div class="card-body"><p class="meta">Mattel <span>·</span> RC &amp; vehicles</p><h3>Die-Cast Racing Trio</h3><p>Race three colourful cars or put your favourite on display.</p>
+<div class="card-end"><strong>$19.99</strong><button type="button" class="add" data-add="diecast" aria-label="Add Die-Cast Racing Trio to bag">Add <span aria-hidden="true">+</span></button></div></div></article><article class="card" data-category="Games" data-name="Hasbro Four-in-a-Row" data-price="24.99">
+<img src="assets/game.webp" alt="Standing yellow game grid with red and teal counters" width="400" height="400" loading="lazy">
+<div class="card-body"><p class="meta">Hasbro <span>·</span> Games</p><h3>Four-in-a-Row</h3><p>Take turns dropping counters and try to make a line of four.</p>
+<div class="card-end"><strong>$24.99</strong><button type="button" class="add" data-add="game" aria-label="Add Four-in-a-Row to bag">Add <span aria-hidden="true">+</span></button></div></div></article><article class="card" data-category="Building" data-name="LEGO Dino Builder Set" data-price="34.99">
+<img src="assets/dino.webp" alt="Green dinosaur assembled from colourful bricks" width="400" height="400" loading="lazy">
+<div class="card-body"><p class="meta">LEGO <span>·</span> Building</p><h3>Dino Builder Set</h3><p>Build a bright green dinosaur and pose it for a prehistoric adventure.</p>
+<div class="card-end"><strong>$34.99</strong><button type="button" class="add" data-add="dino" aria-label="Add Dino Builder Set to bag">Add <span aria-hidden="true">+</span></button></div></div></article><article class="card" data-category="RC &amp; vehicles" data-name="Traxxas Short-Course RC Truck" data-price="329.99">
+<img src="assets/truck.webp" alt="Blue and black remote-control racing truck" width="400" height="400" loading="lazy">
+<div class="card-body"><p class="meta">Traxxas <span>·</span> RC &amp; vehicles</p><h3>Short-Course RC Truck</h3><p>Plan a route with turns, straights and a clear finish line.</p>
+<div class="card-end"><strong>$329.99</strong><button type="button" class="add" data-add="truck" aria-label="Add Short-Course RC Truck to bag">Add <span aria-hidden="true">+</span></button></div></div></article></div></section></main>
+<footer><div class="shell foot"><a class="wordmark" href="index.html"><span aria-hidden="true">✦</span> TOY<strong>RUSH</strong></a><p>ToyRush is an educational storefront prototype. Prices are in AUD.</p><a href="contact.html">Contact</a></div></footer>
+<dialog id="bag-dialog" aria-labelledby="bag-title"><div class="dialog-head"><h2 id="bag-title">Your bag</h2><form method="dialog"><button class="plain" aria-label="Close bag">✕</button></form></div><div id="bag-items"></div><p class="total" id="bag-total"></p><p class="muted">Demo bag. Items stay in this browser when storage is available.</p></dialog>
+<p id="bag-status" class="sr" role="status"></p>
+</body></html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toy Gallery | ToyRush</title>
+<meta name="description" content="Explore ToyRush, an Australian toy shop concept for builders, racers and big imaginations.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/icon.png" type="image/png">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell nav-bar">
+<a class="wordmark" href="index.html" aria-label="ToyRush home"><span aria-hidden="true">✦</span> TOY<strong>RUSH</strong></a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="toys.html">Shop</a><a href="gallery.html" aria-current="page">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<button type="button" class="bag-toggle" data-bag>Bag <span id="bag-count">0</span></button>
+</div></header>
+<main id="main"><section class="shell section"><div class="page-intro"><h1>The play gallery.</h1><p>Open any photo for a closer look at the colours, textures and details.</p></div><div class="grid gallery"><figure><a class="gallery-tile" href="assets/rocket.webp"><img src="assets/rocket.webp" alt="Rocket built from red and cream bricks" width="400" height="400" loading="lazy"><span aria-hidden="true">↗</span></a><figcaption>Retro Space Rocket</figcaption></figure><figure><a class="gallery-tile" href="assets/doll.webp"><img src="assets/doll.webp" alt="Fashion doll in a pink outfit" width="400" height="400" loading="lazy"><span aria-hidden="true">↗</span></a><figcaption>Fashion Studio Doll</figcaption></figure><figure><a class="gallery-tile" href="assets/blaster.webp"><img src="assets/blaster.webp" alt="Orange and teal foam dart toy blaster" width="400" height="400" loading="lazy"><span aria-hidden="true">↗</span></a><figcaption>Foam Dart Blaster</figcaption></figure><figure><a class="gallery-tile" href="assets/monster.webp"><img src="assets/monster.webp" alt="Red RC monster truck with chunky tyres" width="400" height="400" loading="lazy"><span aria-hidden="true">↗</span></a><figcaption>Off-Road Monster Truck</figcaption></figure><figure><a class="gallery-tile" href="assets/diecast.webp"><img src="assets/diecast.webp" alt="Three miniature racing cars in blue, orange and red" width="400" height="400" loading="lazy"><span aria-hidden="true">↗</span></a><figcaption>Die-Cast Racing Trio</figcaption></figure><figure><a class="gallery-tile" href="assets/game.webp"><img src="assets/game.webp" alt="Standing yellow game grid with red and teal counters" width="400" height="400" loading="lazy"><span aria-hidden="true">↗</span></a><figcaption>Four-in-a-Row</figcaption></figure><figure><a class="gallery-tile" href="assets/dino.webp"><img src="assets/dino.webp" alt="Green dinosaur assembled from colourful bricks" width="400" height="400" loading="lazy"><span aria-hidden="true">↗</span></a><figcaption>Dino Builder Set</figcaption></figure><figure><a class="gallery-tile" href="assets/truck.webp"><img src="assets/truck.webp" alt="Blue and black remote-control racing truck" width="400" height="400" loading="lazy"><span aria-hidden="true">↗</span></a><figcaption>Short-Course RC Truck</figcaption></figure></div></section>
+<dialog id="photo" aria-labelledby="photo-title"><div class="dialog-head"><h2 id="photo-title">Toy photo</h2><form method="dialog"><button class="plain" aria-label="Close image">✕</button></form></div><img id="photo-img" alt="" width="600" height="600"></dialog></main>
+<footer><div class="shell foot"><a class="wordmark" href="index.html"><span aria-hidden="true">✦</span> TOY<strong>RUSH</strong></a><p>ToyRush is an educational storefront prototype. Prices are in AUD.</p><a href="contact.html">Contact</a></div></footer>
+<dialog id="bag-dialog" aria-labelledby="bag-title"><div class="dialog-head"><h2 id="bag-title">Your bag</h2><form method="dialog"><button class="plain" aria-label="Close bag">✕</button></form></div><div id="bag-items"></div><p class="total" id="bag-total"></p><p class="muted">Demo bag. Items stay in this browser when storage is available.</p></dialog>
+<p id="bag-status" class="sr" role="status"></p>
+</body></html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | ToyRush</title>
+<meta name="description" content="Explore ToyRush, an Australian toy shop concept for builders, racers and big imaginations.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/icon.png" type="image/png">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell nav-bar">
+<a class="wordmark" href="index.html" aria-label="ToyRush home"><span aria-hidden="true">✦</span> TOY<strong>RUSH</strong></a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="toys.html">Shop</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav>
+<button type="button" class="bag-toggle" data-bag>Bag <span id="bag-count">0</span></button>
+</div></header>
+<main id="main"><section class="shell section"><div class="page-intro"><h1>Let’s talk toys.</h1><p>Try the enquiry form for product questions, gift ideas or feedback.</p></div><div class="contact-grid">
+<aside class="notice"><h2>Contact details</h2><p>Sample store email</p><a class="text-link" href="mailto:hello@toyrush.example">hello@toyrush.example</a><p>Explore toy brand news on social media.</p><a class="text-link" href="https://www.instagram.com/lego/">LEGO on Instagram ↗</a></aside>
+<form id="contact-form" class="contact-form"><p class="muted">All fields are required. This demonstration validates input in your browser.</p>
+<label>Full name<input name="name" autocomplete="name" required minlength="2" maxlength="80"></label>
+<label>Email address<input type="email" name="email" autocomplete="email" required maxlength="150"></label>
+<label>Topic<select name="topic" required><option value="">Choose a topic</option><option>Product question</option><option>Gift ideas</option><option>Website feedback</option></select></label>
+<label>Message<textarea name="message" rows="5" required minlength="10" maxlength="1000" aria-describedby="message-hint"></textarea></label><p id="message-hint" class="muted">Use at least 10 characters.</p>
+<button class="button primary" type="submit">Check enquiry <span aria-hidden="true">↗</span></button>
+<p id="feedback" role="status" tabindex="-1"></p></form></div></section></main>
+<footer><div class="shell foot"><a class="wordmark" href="index.html"><span aria-hidden="true">✦</span> TOY<strong>RUSH</strong></a><p>ToyRush is an educational storefront prototype. Prices are in AUD.</p><a href="contact.html">Contact</a></div></footer>
+<dialog id="bag-dialog" aria-labelledby="bag-title"><div class="dialog-head"><h2 id="bag-title">Your bag</h2><form method="dialog"><button class="plain" aria-label="Close bag">✕</button></form></div><div id="bag-items"></div><p class="total" id="bag-total"></p><p class="muted">Demo bag. Items stay in this browser when storage is available.</p></dialog>
+<p id="bag-status" class="sr" role="status"></p>
+</body></html>
